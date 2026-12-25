@@ -1,4 +1,4 @@
-# AIDE 📚
+# VidyaVoice
 > A voice-first, code-switched AI tutor built for tier-2/3 B.Tech and degree college students in India — explaining broken **DSA**, **SQL**, **System Design**, and **Aptitude & Reasoning** like a senior friend, not a news anchor.
 
 Built for the **Sarvam AI Year-End Hackathon (Dec 25–30, 2026)**.
